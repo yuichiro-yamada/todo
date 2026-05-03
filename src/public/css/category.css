@@ -1,0 +1,91 @@
+.cate__bad-message{
+    margin:0 auto;
+    padding:5px 30px;
+    color:#0f5132;
+    background-color:#f8d7da;
+
+}
+.cate__good-message {
+    margin: 0 auto;
+    padding: 5px 30px;
+    color: #0f5132;
+    background-color: #d1e7dd;
+
+}
+.cate__content{
+    margin: 20px auto 0;
+    padding: 30px 15px;
+    width: 800px;
+}
+
+
+/*新規作成エリア用*/
+.cate__create--form{
+    display: flex;
+    justify-content: space-between;
+    margin:0 0 20px;
+}
+.form__input--text input {
+    padding: 10px;
+    width: 600px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    appearance: none;
+}
+.button__create--submit {
+    padding: 10px;
+    width: 130px;
+    height: 40px;
+    border: none;
+    border-radius: 3px;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}
+/*新規作成エリア用　ここまで*/
+
+.cate__list--title{
+    font-size: 18px;
+    padding:10px 0;
+    margin:5px 0 20px;
+    border-bottom: 1px solid #aaa;
+}
+.cate__edit--form {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+    height:40px;
+    border-bottom: 1px solid #aaa;
+}
+.form__edit--text input {
+    padding: 8px;
+    width: 600px;
+    border: 1px solid #FFF;
+    border-radius: 3px;
+    appearance: none;
+}
+.cate__list--button-lap{
+    width:130px;
+}
+.button__update--submit {
+
+    width: 50px;
+    height: 30px;
+    margin:0 2px;
+    border: none;
+    border-radius: 3px;
+    background:#00B;
+    color: #fff;
+    cursor: pointer;
+}
+.button__delete--submit {
+
+    width: 50px;
+    height: 30px;
+    margin: 0 2px;
+    border: none;
+    border-radius: 3px;
+    background: #f00;
+    color: #fff;
+    cursor: pointer;
+}

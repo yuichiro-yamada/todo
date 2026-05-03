@@ -1,0 +1,134 @@
+.todo__bad-message{
+    margin:0 auto;
+    padding:5px 30px;
+    color:#0f5132;
+    background-color:#f8d7da;
+
+}
+.todo__good-message {
+    margin: 0 auto;
+    padding: 5px 30px;
+    color: #0f5132;
+    background-color: #d1e7dd;
+
+}
+.todo__content{
+    margin: 0 auto;
+    padding: 30px 15px;
+    width: 800px;
+}
+h2{
+    margin:20px auto 10px;
+}
+
+/*新規作成エリア用*/
+.todo__create--area{
+    display:flex;
+    justify-content:space-between;
+    margin:0 0 20px;
+}
+.form__input{
+    display: flex;
+    justify-content: space-between;
+    width:600px;
+}
+.form__input--text input {
+    padding: 10px;
+    width: 390px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    appearance: none;
+}
+.form__select--cate{
+    padding: 10px;
+    width: 200px;
+    /* テキストボックスと同じ幅 */
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    background-color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+
+    /* デフォルトの矢印を消す（テキストボックスと見た目を合わせるため） */
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.button__submit {
+    padding: 10px;
+    width: 130px;
+    height: 40px;
+    border: none;
+    border-radius: 3px;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}
+/*新規作成エリア用　ここまで*/
+
+.todo__list--title{
+    font-size: 18px;
+    padding:10px 0;
+    margin:5px 0 20px;
+    border-bottom: 1px solid #aaa;
+}
+.todo__edit--form {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0;
+    height:40px;
+    border-bottom: 1px solid #aaa;
+}
+
+.form__edit{
+    display: flex;
+    justify-content: space-between;
+    width:600px;
+}
+.form__edit--text input {
+    padding: 8px;
+    width: 390px;
+    border: 1px solid #FFF;
+    border-radius: 3px;
+    appearance: none;
+}
+
+.form__select--cate-list {
+    padding: 5px;
+    width: 200px;
+    border:none;
+    border-radius: 3px;
+    background-color: #fff;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+
+.todo__list--button-lap{
+    width:130px;
+}
+.button__update--submit {
+
+    width: 50px;
+    height: 30px;
+    margin:0 2px;
+    border: none;
+    border-radius: 3px;
+    background:#00B;
+    color: #fff;
+    cursor: pointer;
+}
+.button__delete--submit {
+
+    width: 50px;
+    height: 30px;
+    margin: 0 2px;
+    border: none;
+    border-radius: 3px;
+    background: #f00;
+    color: #fff;
+    cursor: pointer;
+}
